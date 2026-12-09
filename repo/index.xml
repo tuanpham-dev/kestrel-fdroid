@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="repo-icon.png" name="Kestrel" pubkey="308204fc308202e4a003020102020900c8e6def23e3f9c87300d06092a864886f70d01010b0500302b3110300e060355040b1307462d44726f6964311730150603550403130e6b65737472656c2d6664726f69643020170d3236313230383136333734325a180f32303534303432353136333734325a302b3110300e060355040b1307462d44726f6964311730150603550403130e6b65737472656c2d6664726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100db08588718f13e96ab673b0868384ca6faee7334617a212c53c95a701550ff8d9c53b32be3c207652172d292af91f8b6be22dd1076f12bd4404fa16c7a12693f678bf517c5321883f3b509bc2bf57c6d23c927e755a4572c81c082dba4b99da613f1a497536aa108752fc2c0fb03adaabc8107e6095244d99ea9b9039e43fc59cbccab4782cb574e19903980e5d8dcf68fe60e4aebc7918b7c5c23e74caffe6fd68e16542c9b45134be2f0d8bde0df3aa5f76a5c4b84104888dfdc749037742ccc46246f6c37e52fb548d394097769ab80145e276fca6e1b4cd89c34e7f5dbb5878e1605971bed9ce935ee9d143074aa8e6350694d7a1f74e5f3257389fe2fbf83a86fd45325438599a73b82b35eb0e8d12be21766b5a121e35b6bd4e769d994f345997ab69a56f7f4744a9fb92cfb847cb893001de7680991f3d8f0c0b837e25ea3ff6bcc254335791c2ca4c64a7afac50acdc7e659b7a1a19519ea7f65b4956a7e8e52664d1910514cafcd3acbaea8f612b86159dae7a83dd636e50d9bffb5153d4f754b018f410359fb2297152f961ecd125b4b93343d0cb64fd6cca439eb752f9a89629959031e7b5d3c9d48e38dd8b69d1007b6f02a6f353258e50a134105dc1ef36375509293328184d0bcda01d02577f9c9f3cefde427a07632e48444cb1306fd1a835700d135007e74da70032e8eff46ab5af56b448f7b5a0612a7530203010001a321301f301d0603551d0e041604140af569374a16ffafb08f913c71219277dafaa4b9300d06092a864886f70d01010b050003820201004114479c1b76720c094fb5fbec1effa995b2cf47c39ff5fe233c9afc90d9edc6cb30a871b2fee4c14663cf4e9f3c0373edeb5474bb5c8b90c44285a5e74bca329a5d5f7ee3b29af0d40106e79ac54d0b29d22b2a676dea869c083a4675dab990128be097f30847dd81d7464f5649d66f6a9406db83fb4668afb5ddefc97315875d0afeef53ee58fefd5a2797d2ce61df1accc795a817047878e52d9eaa19943b8f8acde05f28e399b740fa2e18f27295270a83e46da6e0c4faa39fda32519a40f5720ae080026ce736594271920891d1f31bf65ea7c31ad695298d9e31618e758b1fe199fb5e3c09006cc338cb8a1bcbc2e531e75aa10d5e1118700c88a4855659102892898ba2f0a1e20de6d867b3d7ae8c145f71400a3c8e44544a1abbba2b21525a6cb7bb53eaa70c3db096c11145e25d0a6c8b7b1636c870d7ea4bd0747f861f048c832dc7ac0cfc1c1e75ae4afb525e3be844cdc1aaff4ae28335f97e4ca2ea849d2157ca1f766eaa39eb1037d52f316b29524f40bf0f4e4d6442c59bb6cd9b8a1823fb526149b807248902fdc3cf3bec4f65817f35305be94498017a0b4bbf5dfbb893dbee8d90bf8a8cc7cc0fac7cb42481989d72941a669e03d261802ee246b6461985e3ac954a8f899375e5e0655a4c676725069129137862a2ff06ad6a0e3ba3c2f365b24b1a1a27f82ce04bb3b3fdf151f957076e8391ec0e7dcb" timestamp="1796843508" url="https://tuanpham-dev.github.io/kestrel-fdroid/repo" version="20002"><description>Kestrel's own F-Droid repository: the Kestrel app (a full Linux desktop on Android, no root), signed by its developer and built from https://github.com/tuanpham-dev/kestrel. Updates arrive here with each release.</description></repo><application id="app.kestrel.linux"><id>app.kestrel.linux</id><added>2026-12-08</added><lastupdated>2026-12-09</lastupdated><name>Kestrel</name><summary>A full Linux desktop on Android, no root: XFCE, KDE Plasma or GNOME on the GPU</summary><desc>&lt;p&gt;Kestrel runs a full Linux desktop on your Android phone or tablet, with no root and no separate computer. Pick a distribution and a desktop, and Kestrel downloads, checks and sets up the system for you.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Linux systems&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Debian, Ubuntu, Fedora or Arch Linux, with XFCE, KDE Plasma or GNOME&lt;/li&gt;
+&lt;li&gt;Keep several systems; each has its own files, apps and desktop&lt;/li&gt;
+&lt;li&gt;Images and the app catalog are signed, and Kestrel refuses anything that does not verify&lt;/li&gt;
+&lt;li&gt;Back up a system to Downloads and restore it&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Fast, on the real GPU&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Kestrel's own Wayland compositor shows Linux windows straight on Android's display, with no VNC and no copy of the frame&lt;/li&gt;
+&lt;li&gt;Mesa with Turnip (Vulkan) and Zink (OpenGL) on Adreno GPUs: WebGL, games and 3D apps run accelerated&lt;/li&gt;
+&lt;li&gt;A runtime that handles system calls inside each program instead of stopping it, as proot does&lt;/li&gt;
+&lt;li&gt;On a rooted device, Root mode runs Linux as real root: faster still, and sudo works&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Windows apps&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open an .exe or .msi from the file manager to install and run Windows programs&lt;/li&gt;
+&lt;li&gt;Wine for ARM64 with FEX (x64), Box64 (x86) and DXVK (Direct3D 8 to 11), as one 90 MB download&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Made for touch&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Direct touch or trackpad mode, gestures, S Pen support and a quick panel&lt;/li&gt;
+&lt;li&gt;Android's keyboard opens for Linux text fields, with a key row for Esc, Tab, Ctrl, Alt and F-keys&lt;/li&gt;
+&lt;li&gt;A full PC keyboard you can resize, and on-screen gamepad layouts&lt;/li&gt;
+&lt;li&gt;A Touch shell with big app icons for phones, on any desktop&lt;/li&gt;
+&lt;li&gt;Hardware keyboards and mice: shortcuts go to Linux, keys can be remapped&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Part of Android&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Install apps: one-tap installs of Firefox, Chrome, LibreOffice, GIMP, Blender, VS Code and more&lt;/li&gt;
+&lt;li&gt;Chrome and VS Code run with their sandbox, no --no-sandbox needed&lt;/li&gt;
+&lt;li&gt;Samsung DeX and pop-up view: each Linux app in its own Android window&lt;/li&gt;
+&lt;li&gt;Shared clipboard, Linux notifications on Android, links opening in your Android apps, sound and microphone&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Requirements&lt;/b&gt;: Android 12 or later on a 64-bit ARM device. GPU acceleration needs a Qualcomm Adreno GPU. Android's child process limit must be lifted (Developer options on Android 14 and later); Kestrel shows the steps for your device.&lt;/p&gt;
+
+&lt;p&gt;Kestrel is free software under the GPL-3.0-or-later. Website: https://tuanpham-dev.github.io/kestrel/&lt;/p&gt;
+</desc><license>GPL-3.0-or-later</license><categories>System</categories><category>System</category><web>https://tuanpham-dev.github.io/kestrel/</web><source>https://github.com/tuanpham-dev/kestrel</source><tracker>https://github.com/tuanpham-dev/kestrel/issues</tracker><changelog>https://github.com/tuanpham-dev/kestrel/blob/main/CHANGELOG.md</changelog><marketversion></marketversion><marketvercode>5</marketvercode><antifeatures>NonFreeAdd</antifeatures><package><version>0.2.2</version><versioncode>5</versioncode><apkname>app.kestrel.linux_5.apk</apkname><hash type="sha256">b4b3d97c1264e0f5ca1795e30e81d6b8de85774f112098b49d0ef89416f0c6ed</hash><size>15442305</size><sdkver>31</sdkver><targetSdkVersion>37</targetSdkVersion><added>2026-12-09</added><sig>aedc6ab7e878ceb5881d8d1c987ddf00</sig><permissions>ACCESS_LOCAL_NETWORK,ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_CAMERA,FOREGROUND_SERVICE_MICROPHONE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECORD_AUDIO,REORDER_TASKS,WAKE_LOCK</permissions><nativecode>arm64-v8a</nativecode></package><package><version>0.2.1</version><versioncode>4</versioncode><apkname>app.kestrel.linux_4.apk</apkname><hash type="sha256">32cc4a41452cbd2cef9c2e9628eae3952ac5557e6190a3b1da93da6589b97d08</hash><size>15393325</size><sdkver>31</sdkver><targetSdkVersion>37</targetSdkVersion><added>2026-12-08</added><sig>aedc6ab7e878ceb5881d8d1c987ddf00</sig><permissions>ACCESS_LOCAL_NETWORK,ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_CAMERA,FOREGROUND_SERVICE_MICROPHONE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECORD_AUDIO,REORDER_TASKS,WAKE_LOCK</permissions><nativecode>arm64-v8a</nativecode></package></application></fdroid>
